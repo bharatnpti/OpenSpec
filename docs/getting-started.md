@@ -249,5 +249,6 @@ openspec view
 
 - [Workflows](workflows.md) - Common patterns and when to use each command
 - [Commands](commands.md) - Full reference for all slash commands
+- [IDE Integration](ide-integration.md) - How OpenSpec hooks into Cursor, VS Code, etc.
 - [Concepts](concepts.md) - Deeper understanding of specs, changes, and schemas
 - [Customization](customization.md) - Make OpenSpec work your way
